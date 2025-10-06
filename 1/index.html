@@ -4,11 +4,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
     <!-- Bootstrap CSS -->
+     <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
     <!-- CSS only -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" rel="stylesheet"
-      integrity="sha384-KyZXEAg3QhqLMpG8r+8fhAXLRk2vvoC2f3B09zVXn8CA5QIVfZOJ3BCsw2P0p/We" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css"
+     rel="stylesheet"
+      integrity="sha384-KyZXEAg3QhqLMpG8r+8fhAXLRk2vvoC2f3B09zVXn8CA5QIVfZOJ3BCsw2P0p/We" 
+      crossorigin="anonymous">
   </head>
   <body>
     <div id="container" class="container m-3"></div>
+     <script type="text/babel">
+      
+      class Card extends React.Component {
+        render() {
+          return (
+            <div className="card">
+              <div className="card-body">
+                <h4 className="card-title">Card title</h4>
+                <p className="card-text">
+                  Some quick example text to build on the card
+                </p>
+                <button type="button" className="btn btn-primary">
+                  Go somewhere
+                </button>
+              </div>
+            </div>
+          );
+        }
+      }
+      const container = document.getElementById("container");
+      ReactDOM.render(<Card />, container);
+    </script>
   </body>
 </html>
